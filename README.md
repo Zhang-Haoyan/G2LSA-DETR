@@ -1,1 +1,1 @@
-# G2LSA_DETR
+# G2LSA-DETR
